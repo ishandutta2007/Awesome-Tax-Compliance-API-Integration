@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Tax-Compliance-API-Integration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Tax-Compliance-API-Integration?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Tax-Compliance-API-Integration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Tax-Compliance-API-Integration?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follww" /></a>
 </p>
 
@@ -74,52 +74,52 @@ The global indirect tax management software market (covering VAT, GST, sales tax
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo (Accounting Localization & EDI Connectors)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Accounting Localization & EDI Connectors)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP providing extensible tax engine APIs, country-specific EDI/e-invoicing connectors, and Avalara/TaxCloud integration modules.
 
-- **[ERPNext (Frappe Tax & REST API)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe Tax & REST API)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP exposing REST APIs and webhooks for automated tax template assignment, GST/VAT ledger posting, and external tax engine sync.
 
-- **[Medusa (Tax Provider Interface)](https://github.com/medusajs/medusa)** [![GitHub stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
+- **[Medusa (Tax Provider Interface)](https://github.com/medusajs/medusa)** [![GitHub_Stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
   Modular open-source commerce engine providing an extensible `AbstractTaxService` interface for integrating regional tax APIs and custom checkout tax rules.
 
-- **[Saleor (Tax App Webhook API)](https://github.com/saleor/saleor)** [![GitHub stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
+- **[Saleor (Tax App Webhook API)](https://github.com/saleor/saleor)** [![GitHub_Stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
   Composable open-source headless commerce platform offering synchronous tax calculation webhooks (`CalculateTaxes`) to plug in custom or third-party tax engines.
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Open-source metering and usage-based billing API exposing REST endpoints and webhooks to assign customer/organization tax rates and sync itemized tax data.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Open-source invoicing and billing platform offering full REST APIs and webhooks for multi-rate tax calculations, client portals, and tax reporting.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting software with REST API support for multi-currency tax rates, invoicing, and expense tax tracking.
 
-- **[Kill Bill (Tax Plugin Architecture)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (Tax Plugin Architecture)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing and payments engine featuring a dedicated `TaxPluginApi` with open-source connectors for Avalara AvaTax and custom tax engines.
 
-- **[Mustangproject](https://github.com/ZUGFeRD/mustangproject)** [![GitHub stars](https://img.shields.io/github/stars/ZUGFeRD/mustangproject?style=social&color=white)](https://github.com/ZUGFeRD/mustangproject/stargazers)  
+- **[Mustangproject](https://github.com/ZUGFeRD/mustangproject)** [![GitHub_Stars](https://img.shields.io/github/stars/ZUGFeRD/mustangproject?style=social&color=white)](https://github.com/ZUGFeRD/mustangproject/stargazers)  
   Open-source Java library and CLI API for generating, parsing, and validating ZUGFeRD and Factur-X XML/PDF-A3 electronic invoices for European tax clearance.
 
-- **[Sales Tax Rates Library (`node-sales-tax`)](https://github.com/valeriansaliou/node-sales-tax)** [![GitHub stars](https://img.shields.io/github/stars/valeriansaliou/node-sales-tax?style=social&color=white)](https://github.com/valeriansaliou/node-sales-tax/stargazers)  
+- **[Sales Tax Rates Library (`node-sales-tax`)](https://github.com/valeriansaliou/node-sales-tax)** [![GitHub_Stars](https://img.shields.io/github/stars/valeriansaliou/node-sales-tax?style=social&color=white)](https://github.com/valeriansaliou/node-sales-tax/stargazers)  
   Open-source Node.js tax calculation library and curated global dataset providing sales tax, VAT, and GST lookups with B2B reverse-charge support.
 
-- **[Invopop (GOBL - Go Business Language & API)](https://github.com/invopop/gobl)** [![GitHub stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
+- **[Invopop (GOBL - Go Business Language & API)](https://github.com/invopop/gobl)** [![GitHub_Stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
   Open-source structured document and tax calculation API/library standardizing global e-invoicing, tax rules, and regulatory clearance across jurisdictions.
 
-- **[India Compliance (Frappe / ERPNext API Integration)](https://github.com/resilient-tech/india-compliance)** [![GitHub stars](https://img.shields.io/github/stars/resilient-tech/india-compliance?style=social&color=white)](https://github.com/resilient-tech/india-compliance/stargazers)  
+- **[India Compliance (Frappe / ERPNext API Integration)](https://github.com/resilient-tech/india-compliance)** [![GitHub_Stars](https://img.shields.io/github/stars/resilient-tech/india-compliance?style=social&color=white)](https://github.com/resilient-tech/india-compliance/stargazers)  
   Open-source GST API integration app for ERPNext automating Indian IRP e-Invoicing (IRN), e-Waybill generation, GSTIN verification, and GSTR reconciliation.
 
-- **[OpenPEPPOL / phase4 (`phax/phase4`)](https://github.com/phax/phase4)** [![GitHub stars](https://img.shields.io/github/stars/phax/phase4?style=social&color=white)](https://github.com/phax/phase4/stargazers)  
+- **[OpenPEPPOL / phase4 (`phax/phase4`)](https://github.com/phax/phase4)** [![GitHub_Stars](https://img.shields.io/github/stars/phax/phase4?style=social&color=white)](https://github.com/phax/phase4/stargazers)  
   Open-source Java library and gateway implementing the PEPPOL AS4 messaging protocol for automated B2G/B2B electronic invoice transmission and tax APIs.
 
-- **[PolicyEngine API (`policyengine-us`)](https://github.com/PolicyEngine/policyengine-us)** [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers)  
+- **[PolicyEngine API (`policyengine-us`)](https://github.com/PolicyEngine/policyengine-us)** [![GitHub_Stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers)  
   Open-source Python tax and benefit calculation engine powering open REST APIs for federal, state, and local tax computations.
 
-- **[EU VAT Validation Library (`jsvat`)](https://github.com/se-panfilov/jsvat)** [![GitHub stars](https://img.shields.io/github/stars/se-panfilov/jsvat?style=social&color=white)](https://github.com/se-panfilov/jsvat/stargazers)  
+- **[EU VAT Validation Library (`jsvat`)](https://github.com/se-panfilov/jsvat)** [![GitHub_Stars](https://img.shields.io/github/stars/se-panfilov/jsvat?style=social&color=white)](https://github.com/se-panfilov/jsvat/stargazers)  
   Lightweight open-source JavaScript/TypeScript SDK for offline checksum validation of EU and international VAT identification numbers.
 
-- **[TaxJar Node.js SDK (`taxjar-node`)](https://github.com/taxjar/taxjar-node)** [![GitHub stars](https://img.shields.io/github/stars/taxjar/taxjar-node?style=social&color=white)](https://github.com/taxjar/taxjar-node/stargazers)  
+- **[TaxJar Node.js SDK (`taxjar-node`)](https://github.com/taxjar/taxjar-node)** [![GitHub_Stars](https://img.shields.io/github/stars/taxjar/taxjar-node?style=social&color=white)](https://github.com/taxjar/taxjar-node/stargazers)  
   Official open-source Node.js client for the TaxJar SmartCalcs API, enabling real-time sales tax rate lookups, nexus checks, and transaction reporting.
 
 
